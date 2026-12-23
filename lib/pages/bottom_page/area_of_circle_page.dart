@@ -16,7 +16,8 @@ class _AreaOfCirclePageState extends State<AreaOfCirclePage> {
     if (r != null) {
       final area = 3.14159 * r * r;
       setState(() {
-        result = 'Radius: ${r.toStringAsFixed(2)}, Area: ${area.toStringAsFixed(2)}';
+        result =
+            'Radius: ${r.toStringAsFixed(2)}, Area: ${area.toStringAsFixed(2)}';
       });
     }
   }
@@ -53,17 +54,27 @@ class _AreaOfCirclePageState extends State<AreaOfCirclePage> {
             ElevatedButton(
               onPressed: _calculate,
               style: ElevatedButton.styleFrom(
-                padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 40,
+                  vertical: 15,
+                ),
                 backgroundColor: Colors.deepPurple,
                 foregroundColor: Colors.white,
               ),
-              child: const Text('Calculate Area', style: TextStyle(fontSize: 18)),
+              child: const Text(
+                'Calculate Area',
+                style: TextStyle(fontSize: 18),
+              ),
             ),
             const SizedBox(height: 30),
             if (result != null)
               Text(
                 result!,
-                style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: Colors.blue),
+                style: const TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.blue,
+                ),
               ),
           ],
         ),
